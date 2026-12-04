@@ -1,6 +1,4 @@
-## Hi there 👋
-
-<!--# Hi there, I'm Jianing 👋
+## Hi there, I'm Jianing 👋
 
 ### HRBP | Global Talent Acquisition | People & Organization | AI in HR
 
